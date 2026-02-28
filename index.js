@@ -62,7 +62,7 @@ console.log(res3)
 
 // Q 4) write a function that return second largest number from an array
 
-const arr4 = [4, 9, 0, 2, 6,5,9, 7, 1]
+const arr4 = [4,9,0,2,6,5,9,7,1]     
 
 function secondlar(arr) {
      let largest = arr[0]
@@ -84,7 +84,7 @@ console.log(res4)
 // find missing number from 0 to n -leetcode problem
 
 
-let arr5=[0,5,4,1,2]
+let arr5=[0,4,9,8,7,6,1,2,3]
 function findmissing(arr) {
     let n = arr.length
     let sum = 0
@@ -98,3 +98,4 @@ function findmissing(arr) {
 }
 let res5 = findmissing(arr5)
 console.log(res5)
+
